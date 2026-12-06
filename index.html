@@ -4,119 +4,262 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shree Radha Engineering | Industrial &amp; Aluminium Roofing Solutions</title>
-<meta name="description" content="Shree Radha Engineering — aluminium roofing sheet installation, standing seam and industrial roofing for airports, industrial buildings and infrastructure projects across India.">
+<meta name="description" content="Shree Radha Engineering — aluminium roofing sheet installation, standing seam roofing systems and industrial roofing for airports, industrial buildings and infrastructure projects across India.">
+<meta name="theme-color" content="#0d1014">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="nav">
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a href="#top" class="brand">
+    <a href="#top" class="brand" aria-label="Shree Radha Engineering home">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 40 40"><path d="M4 22 20 8l16 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M10 22v12h20V22" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+        <svg viewBox="0 0 44 44"><path d="M5 23 22 8l17 15" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 22v15M17 18v19M22 14v23M27 18v19M32 22v15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".7"/></svg>
       </span>
-      <span class="brand-text">Shree Radha <b>Engineering</b></span>
+      <span class="brand-text"><b>Shree Radha</b><small>Engineering</small></span>
     </a>
-    <nav class="links">
+    <nav class="links" id="links">
       <a href="#about">About</a>
       <a href="#services">Services</a>
+      <a href="#sectors">Sectors</a>
+      <a href="#process">Process</a>
       <a href="#projects">Projects</a>
-      <a href="#why">Why Us</a>
-      <a href="#contact" class="btn btn-sm">Contact</a>
+      <a href="#contact" class="btn btn-sm">Start a Project</a>
     </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </div>
 </header>
 
+<!-- ============ HERO ============ -->
 <section class="hero" id="top">
   <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-seams" aria-hidden="true"></div>
   <div class="wrap hero-content">
-    <p class="eyebrow">Pan-India Roofing Contractor</p>
-    <h1>SHREE RADHA<br>ENGINEERING</h1>
-    <p class="tagline">Industrial &amp; Aluminium Roofing Solutions</p>
-    <div class="hero-actions">
-      <a href="#contact" class="btn">Get a Quote</a>
-      <a href="#services" class="btn btn-ghost">Our Services</a>
+    <p class="eyebrow reveal">Industrial &amp; Aluminium Roofing Solutions</p>
+    <h1 class="reveal">Roofs engineered for<br><em>India’s landmark</em> infrastructure.</h1>
+    <p class="hero-sub reveal">Aluminium roofing sheet installation, standing seam systems and industrial roofing for airports, industrial buildings and large-scale projects across India.</p>
+    <div class="hero-actions reveal">
+      <a href="#contact" class="btn">Discuss Your Project <span aria-hidden="true">→</span></a>
+      <a href="#projects" class="btn btn-ghost">View Our Work</a>
+    </div>
+  </div>
+  <div class="hero-strip">
+    <div class="wrap strip-inner">
+      <div><strong>Airports</strong><span>Terminal &amp; hangar roofing</span></div>
+      <div><strong>Industrial</strong><span>Plants, factories, warehouses</span></div>
+      <div><strong>Infrastructure</strong><span>Large-span public projects</span></div>
+      <div><strong>Pan-India</strong><span>Mobilisation across states</span></div>
     </div>
   </div>
 </section>
 
+<!-- ============ ABOUT ============ -->
 <section class="section" id="about">
   <div class="wrap about">
-    <div>
-      <p class="eyebrow">About Us</p>
-      <h2>Roofing built for large-scale infrastructure</h2>
+    <div class="about-media reveal">
+      <div class="about-img" style="--img:url('images/about.jpg')"></div>
+      <div class="about-badge">
+        <span class="badge-big">Safety</span>
+        <span class="badge-small">first, on every site</span>
+      </div>
     </div>
-    <p class="lead">Shree Radha Engineering specializes in aluminium roofing sheet installation and industrial roofing works. We undertake roofing projects for airports, industrial buildings, and large-scale infrastructure projects across India, focusing on quality workmanship, safety, and timely execution.</p>
+    <div class="about-copy">
+      <p class="eyebrow reveal">About Us</p>
+      <h2 class="reveal">Precision roofing, <em>delivered at scale.</em></h2>
+      <p class="lead reveal">Shree Radha Engineering specializes in aluminium roofing sheet installation and industrial roofing works. We undertake roofing projects for airports, industrial buildings, and large-scale infrastructure projects across India, focusing on quality workmanship, safety, and timely execution.</p>
+      <ul class="pillars reveal">
+        <li><b>Quality</b><span>Workmanship that holds up for decades of weather.</span></li>
+        <li><b>Safety</b><span>Disciplined at-height practices on every site.</span></li>
+        <li><b>Timeliness</b><span>Planned execution that keeps your schedule intact.</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section class="section alt" id="services">
+<!-- ============ SERVICES ============ -->
+<section class="section dark" id="services">
   <div class="wrap">
-    <p class="eyebrow">Our Services</p>
-    <h2>What we do</h2>
-    <div class="cards">
-      <article class="card"><span class="num">01</span><h3>Aluminium Roofing Sheet Installation</h3></article>
-      <article class="card"><span class="num">02</span><h3>Industrial &amp; Metal Roofing</h3></article>
-      <article class="card"><span class="num">03</span><h3>Standing Seam Roofing Systems</h3></article>
-      <article class="card"><span class="num">04</span><h3>Airport Roofing Projects</h3></article>
-      <article class="card"><span class="num">05</span><h3>Roofing Rectification &amp; Maintenance</h3></article>
+    <div class="section-head">
+      <div>
+        <p class="eyebrow reveal">Our Services</p>
+        <h2 class="reveal">Complete roofing expertise, <em>from sheet to seam.</em></h2>
+      </div>
+      <p class="head-note reveal">One specialist team for installation, systems and long-term roof care.</p>
+    </div>
+    <div class="services">
+      <article class="service reveal">
+        <span class="s-num">01</span>
+        <h3>Aluminium Roofing Sheet Installation</h3>
+        <p>Lightweight, corrosion-resistant aluminium roofing installed to a precise, weather-tight finish.</p>
+      </article>
+      <article class="service reveal">
+        <span class="s-num">02</span>
+        <h3>Industrial &amp; Metal Roofing</h3>
+        <p>Durable metal roofing for factories, plants and warehouses built for heavy-duty performance.</p>
+      </article>
+      <article class="service reveal">
+        <span class="s-num">03</span>
+        <h3>Standing Seam Roofing Systems</h3>
+        <p>Concealed-fix standing seam roofs for long spans, clean lines and superior leak resistance.</p>
+      </article>
+      <article class="service reveal">
+        <span class="s-num">04</span>
+        <h3>Airport Roofing Projects</h3>
+        <p>Large-span terminal and airside roofing executed to the exacting standards of aviation projects.</p>
+      </article>
+      <article class="service reveal">
+        <span class="s-num">05</span>
+        <h3>Roofing Rectification &amp; Maintenance</h3>
+        <p>Leak rectification, sheet replacement and planned maintenance to extend the life of your roof.</p>
+      </article>
+      <a href="#contact" class="service service-cta reveal">
+        <h3>Have a roofing requirement?</h3>
+        <p>Share your drawings or site details and get a response from our team.</p>
+        <span class="arrow">Request a Quote →</span>
+      </a>
     </div>
   </div>
 </section>
 
+<!-- ============ SECTORS ============ -->
+<section class="section" id="sectors">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow reveal">Sectors We Serve</p>
+        <h2 class="reveal">Built for projects <em>where failure isn’t an option.</em></h2>
+      </div>
+    </div>
+    <div class="sectors">
+      <div class="sector reveal" style="--img:url('images/sector-airport.jpg')"><div><span>01</span><h3>Airports</h3><p>Terminals, hangars &amp; aviation facilities</p></div></div>
+      <div class="sector reveal" style="--img:url('images/sector-industrial.jpg')"><div><span>02</span><h3>Industrial Buildings</h3><p>Factories, plants &amp; warehousing</p></div></div>
+      <div class="sector reveal" style="--img:url('images/sector-infra.jpg')"><div><span>03</span><h3>Infrastructure</h3><p>Large-scale public &amp; commercial projects</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section alt" id="process">
+  <div class="wrap">
+    <div class="section-head center">
+      <div>
+        <p class="eyebrow reveal">How We Work</p>
+        <h2 class="reveal">A disciplined process, <em>start to handover.</em></h2>
+      </div>
+    </div>
+    <ol class="process">
+      <li class="reveal"><span>01</span><h3>Site Assessment</h3><p>Review of drawings, site conditions and project requirements.</p></li>
+      <li class="reveal"><span>02</span><h3>Planning</h3><p>Material, manpower and safety planning aligned to your schedule.</p></li>
+      <li class="reveal"><span>03</span><h3>Installation</h3><p>Precise execution by our skilled installation team.</p></li>
+      <li class="reveal"><span>04</span><h3>Quality Check &amp; Handover</h3><p>Inspection and on-time handover of a weather-tight roof.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
 <section class="section" id="projects">
   <div class="wrap">
-    <p class="eyebrow">Our Work</p>
-    <h2>Project gallery</h2>
-    <!-- Put photos in the images/ folder as project-1.jpg, project-2.jpg ... Missing ones are hidden automatically. -->
-    <div class="gallery">
-      <figure><img src="images/project-1.jpg" alt="Roofing project" loading="lazy" onerror="this.parentElement.remove()"></figure>
-      <figure><img src="images/project-2.jpg" alt="Roofing project" loading="lazy" onerror="this.parentElement.remove()"></figure>
-      <figure><img src="images/project-3.jpg" alt="Roofing project" loading="lazy" onerror="this.parentElement.remove()"></figure>
-      <figure><img src="images/project-4.jpg" alt="Roofing project" loading="lazy" onerror="this.parentElement.remove()"></figure>
-      <figure><img src="images/project-5.jpg" alt="Roofing project" loading="lazy" onerror="this.parentElement.remove()"></figure>
-      <figure><img src="images/project-6.jpg" alt="Roofing project" loading="lazy" onerror="this.parentElement.remove()"></figure>
-      <figure><img src="images/project-7.jpg" alt="Roofing project" loading="lazy" onerror="this.parentElement.remove()"></figure>
-      <figure><img src="images/project-8.jpg" alt="Roofing project" loading="lazy" onerror="this.parentElement.remove()"></figure>
-      <figure><img src="images/project-9.jpg" alt="Roofing project" loading="lazy" onerror="this.parentElement.remove()"></figure>
+    <div class="section-head">
+      <div>
+        <p class="eyebrow reveal">Our Work</p>
+        <h2 class="reveal">Projects that <em>speak for us.</em></h2>
+      </div>
+      <p class="head-note reveal">A selection of roofing works executed by our team.</p>
     </div>
+    <!--
+      PHOTOS: put images in /images as project-1.jpg ... project-9.jpg.
+      Edit each <figcaption> with the project name & location. Missing photos hide automatically.
+    -->
+    <div class="gallery" id="gallery">
+      <figure class="reveal"><img src="images/project-1.jpg" alt="Roofing project" decoding="async"><figcaption><b>Project Name</b><span>City, State</span></figcaption></figure>
+      <figure class="reveal"><img src="images/project-2.jpg" alt="Roofing project" decoding="async"><figcaption><b>Project Name</b><span>City, State</span></figcaption></figure>
+      <figure class="reveal"><img src="images/project-3.jpg" alt="Roofing project" decoding="async"><figcaption><b>Project Name</b><span>City, State</span></figcaption></figure>
+      <figure class="reveal"><img src="images/project-4.jpg" alt="Roofing project" decoding="async"><figcaption><b>Project Name</b><span>City, State</span></figcaption></figure>
+      <figure class="reveal"><img src="images/project-5.jpg" alt="Roofing project" decoding="async"><figcaption><b>Project Name</b><span>City, State</span></figcaption></figure>
+      <figure class="reveal"><img src="images/project-6.jpg" alt="Roofing project" decoding="async"><figcaption><b>Project Name</b><span>City, State</span></figcaption></figure>
+      <figure class="reveal"><img src="images/project-7.jpg" alt="Roofing project" decoding="async"><figcaption><b>Project Name</b><span>City, State</span></figcaption></figure>
+      <figure class="reveal"><img src="images/project-8.jpg" alt="Roofing project" decoding="async"><figcaption><b>Project Name</b><span>City, State</span></figcaption></figure>
+      <figure class="reveal"><img src="images/project-9.jpg" alt="Roofing project" decoding="async"><figcaption><b>Project Name</b><span>City, State</span></figcaption></figure>
+    </div>
+    <p class="gallery-empty" id="galleryEmpty" hidden>Project photographs coming soon.</p>
   </div>
 </section>
 
-<section class="section dark" id="why">
-  <div class="wrap">
-    <p class="eyebrow">Why Choose Us?</p>
-    <h2>Reliable from first sheet to final seam</h2>
+<!-- ============ WHY US ============ -->
+<section class="section dark why-sec" id="why">
+  <div class="wrap why-grid">
+    <div>
+      <p class="eyebrow reveal">Why Choose Us?</p>
+      <h2 class="reveal">The contractor you can <em>build your schedule around.</em></h2>
+      <a href="#contact" class="btn reveal">Work With Us <span aria-hidden="true">→</span></a>
+    </div>
     <ul class="why">
-      <li><span>✓</span>Quality Workmanship</li>
-      <li><span>✓</span>Skilled Installation Team</li>
-      <li><span>✓</span>Safety-Focused Execution</li>
-      <li><span>✓</span>Timely Project Completion</li>
-      <li><span>✓</span>Pan-India Project Capabilities</li>
+      <li class="reveal"><span class="tick">✓</span><div><b>Quality Workmanship</b><small>Clean detailing and weather-tight finishes on every sheet.</small></div></li>
+      <li class="reveal"><span class="tick">✓</span><div><b>Skilled Installation Team</b><small>Experienced crews trained for large-span and at-height work.</small></div></li>
+      <li class="reveal"><span class="tick">✓</span><div><b>Safety-Focused Execution</b><small>Safety planning and protective practices built into every job.</small></div></li>
+      <li class="reveal"><span class="tick">✓</span><div><b>Timely Project Completion</b><small>Execution planned around your milestones and handover dates.</small></div></li>
+      <li class="reveal"><span class="tick">✓</span><div><b>Pan-India Project Capabilities</b><small>Teams that mobilise to project sites across the country.</small></div></li>
     </ul>
   </div>
 </section>
 
-<section class="section" id="contact">
+<!-- ============ CONTACT ============ -->
+<section class="section contact-sec" id="contact">
   <div class="wrap contact">
-    <p class="eyebrow">Let’s Work Together</p>
-    <h2>Looking for a reliable roofing installation contractor?</h2>
-    <p class="lead">Contact Shree Radha Engineering for your upcoming projects.</p>
-    <div class="contact-row">
-      <!-- Replace the phone number and email below -->
-      <a class="contact-pill" href="tel:+910000000000">📞 [Phone Number]</a>
-      <a class="contact-pill" href="mailto:info@example.com">✉️ [Email Address]</a>
+    <div class="contact-copy">
+      <p class="eyebrow reveal">Let’s Work Together</p>
+      <h2 class="reveal">Looking for a reliable <em>roofing installation contractor?</em></h2>
+      <p class="lead reveal">Contact Shree Radha Engineering for your upcoming projects.</p>
+      <!-- EDIT: replace phone, WhatsApp and email (also in the form script & WhatsApp button below) -->
+      <div class="contact-list reveal">
+        <a href="tel:+910000000000"><span>Phone</span><b>[Phone Number]</b></a>
+        <a href="mailto:info@example.com"><span>Email</span><b>[Email Address]</b></a>
+        <a href="https://wa.me/910000000000" target="_blank" rel="noopener"><span>WhatsApp</span><b>Chat with us</b></a>
+      </div>
     </div>
+    <form class="form reveal" id="enquiry">
+      <h3>Project Enquiry</h3>
+      <div class="row">
+        <label>Name<input name="name" required></label>
+        <label>Company<input name="company"></label>
+      </div>
+      <div class="row">
+        <label>Phone<input name="phone" type="tel" required></label>
+        <label>Project Location<input name="location"></label>
+      </div>
+      <label>Service Required
+        <select name="service">
+          <option>Aluminium Roofing Sheet Installation</option>
+          <option>Industrial &amp; Metal Roofing</option>
+          <option>Standing Seam Roofing Systems</option>
+          <option>Airport Roofing Projects</option>
+          <option>Roofing Rectification &amp; Maintenance</option>
+        </select>
+      </label>
+      <label>Project Details<textarea name="details" rows="4" placeholder="Area, timeline, scope…"></textarea></label>
+      <button class="btn btn-full" type="submit">Send Enquiry on WhatsApp <span aria-hidden="true">→</span></button>
+    </form>
   </div>
 </section>
 
 <footer class="footer">
-  <div class="wrap">© <span id="yr">2026</span> Shree Radha Engineering · Industrial &amp; Aluminium Roofing Solutions</div>
+  <div class="wrap footer-inner">
+    <div class="brand foot-brand">
+      <span class="brand-text"><b>Shree Radha</b><small>Engineering</small></span>
+    </div>
+    <p>Industrial &amp; Aluminium Roofing Solutions · Pan-India</p>
+    <p class="copy">© <span id="yr">2026</span> Shree Radha Engineering. All rights reserved.</p>
+  </div>
 </footer>
 
-<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+<a class="wa-float" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.7c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.7 10.7 0 1 1 16 26.7Zm5.9-8c-.3-.2-1.9-1-2.2-1-.3-.2-.5-.2-.7.1l-1 1.3c-.2.2-.4.2-.7.1a8.8 8.8 0 0 1-4.4-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 5 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5l-.9-.4Z"/></svg>
+</a>
+
+<script src="script.js"></script>
 </body>
 </html>
